@@ -2,6 +2,7 @@ The device can be controlled multiple ways:<br>
 
 **Windows users**:<br> I recommend downloading [PuTTY](https://www.putty.org/) to control the device. In Windows, go to `Device Manager`, select `Ports` and the device should show up as COM# (# will vary). In PuTTY, select `Connection Type: Serial` and enter COM# (# being the # you see in Device Manager, see images for an example). Make sure `Speed is set to 9600`. You can save your configuration by entering a name and using the Save button. Then you can load the configuration using Load. See image for example.
 ![putty](https://user-images.githubusercontent.com/89006649/163255730-a5c36813-b4a7-441c-adde-c2492dd997ba.jpg)
+![zeld](https://user-images.githubusercontent.com/89006649/163288126-9b8b40e7-5700-4a56-965b-d8af53d7fc5c.jpg)
 
 ***
 <br>
