@@ -8,7 +8,7 @@ Flash the Arduino (MEGA PRO 2560) using the Arduino IDE. [This page](https://git
 [N64.ino](https://github.com/jgazeley/n64cartreader/blob/main/code/N64.ino)<br>
 [options.h](https://github.com/jgazeley/n64cartreader/blob/main/code/options.h)
 
-Prepare your SD card by formatting it to FAT32 and copying the n64.txt file to the root directory of the SD card.
+Prepare your SD card by formatting it to FAT32 and copying the [n64.txt](https://github.com/sanni/cartreader/blob/master/sd/n64.txt) file to the root directory of the SD card.
 
 Connect to the device to ensure everything is working. The device is completely powered through USB, and must be controlled with either a computer or an Android phone or tablet.
 
