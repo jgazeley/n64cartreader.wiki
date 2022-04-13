@@ -1,12 +1,14 @@
 The device can be controlled multiple ways:<br>
 
-**For Windows systems**:<br> I recommend downloading [PuTTY](https://www.putty.org/) to control the device. In Windows, go to "Device Manager", select "Ports" and the device should show up as COM# (# will vary). In PuTTY, select Connection Type: "Serial" and enter COM# (# being the # you see in Device Manager, see images for an example). Make sure Speed is set to "9600". You can save your configuration by entering a name and using the Save button. Then you can load the configuration using Load. See image for example.
+**Windows users**:<br> I recommend downloading [PuTTY](https://www.putty.org/) to control the device. In Windows, go to `Device Manager`, select `Ports` and the device should show up as COM# (# will vary). In PuTTY, select `Connection Type: Serial` and enter COM# (# being the # you see in Device Manager, see images for an example). Make sure `Speed is set to 9600`. You can save your configuration by entering a name and using the Save button. Then you can load the configuration using Load. See image for example.
 ![putty](https://user-images.githubusercontent.com/89006649/163255730-a5c36813-b4a7-441c-adde-c2492dd997ba.jpg)
 
 ***
 <br>
 
-**Linux/Mac users**:<br> I recommend using screen. Determine the USB device name (example: /dev/ttyUSB0 or /dev/ACM0) and then enter sudo screen /dev/tty<device name> where <device name> is USB0, ACM0, or whatever the device is called on your system. One way to determine the device name is to enter the following command sequence:
+**Linux/Mac users**:<br> I recommend using screen. Determine the USB device name (example: /dev/ttyUSB0 or /dev/ACM0) and then enter `sudo screen /dev/tty<device name>` where `<device name>` is USB0, ACM0, or whatever the device is called on your system. 
+
+To determine device name:
 
 Make sure the N64 cart reader is not connected, and then enter the following:<br>
 `ls /dev/tty* > temp1`<br>
@@ -31,6 +33,6 @@ Use the device name to connect to the device with screen:<br>
 ***
 <br>
 
-**Android users**:<br> Download the app "Serial USB Terminal" and import [this](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) configuration file for easy setup. A USB OTG adapter is also required.
+**Android users**:<br> Download the app [Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal&hl=en_US&gl=US) and import [this](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) configuration file for easy setup. A [USB OTG adapter](https://www.google.com/search?q=usb+otg+adapter&rlz=1C1ONGR_enUS996US996&oq=USB+OTG+adapter&aqs=chrome.0.35i39j0i512l9.1758j0j7&sourceid=chrome&ie=UTF-8) is also required.<br><br>
 ![android](https://user-images.githubusercontent.com/89006649/163268388-61a010c8-ae6e-454b-9bd1-7234e96d6664.png)
 
