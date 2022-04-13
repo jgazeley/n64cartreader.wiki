@@ -1,6 +1,6 @@
 **Step 1**:<br> Solder the pin headers for the MEGA PRO 2560, SD card module, and Clock generator. _This is not a soldering tutorial but there are plenty of great resources on YouTube and elsewhere online for soldering tips._
 
-I typically place the pin headers facing down for all of these parts. See the parts list image above for the "top" of each module.
+I typically place the pin headers facing down for all of these parts. See the parts list for the "top" of each module.
 
 The MEGA PRO 2560 has a spare 2x3 pin header that should not be soldered to the board. Only solder the 2x16, 2x21, and the 2x6 header for pins D48-D53. See red boxes below for the required pins.
 
