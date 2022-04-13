@@ -5,6 +5,7 @@ The device can be controlled multiple ways:<br>
 
 ***
 <br>
+
 **Linux/Mac users**:<br> I recommend using screen. Determine the USB device name (example: /dev/ttyUSB0 or /dev/ACM0) and then enter sudo screen /dev/tty<device name> where <device name> is USB0, ACM0, or whatever the device is called on your system. One way to determine the device name is to enter the following command sequence:
 
 Make sure the N64 cart reader is not connected, and then enter the following:<br>
@@ -29,5 +30,7 @@ Use the device name to connect to the device with screen:<br>
 
 ***
 <br>
-*Android users:<br> Download the app "Serial USB Terminal" and import [this](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) configuration file for easy setup. A USB OTG adapter is also required.
-![Screenshot_20220317-013020](https://user-images.githubusercontent.com/89006649/163248865-da5706ab-1241-4c55-8b6c-3c2b1868ea7b.png)
+
+**Android users**:<br> Download the app "Serial USB Terminal" and import [this](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) configuration file for easy setup. A USB OTG adapter is also required.
+![android](https://user-images.githubusercontent.com/89006649/163268388-61a010c8-ae6e-454b-9bd1-7234e96d6664.png)
+
