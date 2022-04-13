@@ -1,21 +1,25 @@
 **Downloads**:<br>
+
 [Flashing the Arduino (MEGA PRO 2560)](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino) - Portable install download with Arduino IDE and necessary sanni Cart Reader code included
 
 [n64.txt](https://github.com/sanni/cartreader/blob/master/sd/n64.txt) - Copy to root of micro SD card<br>
 
-[Serial USB Terminal configuration](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) - For Android users; in Serial USB Terminal app, go to options and import this configuration file for easy setup.
+[PuTTY](https://www.putty.org/) - Recommended for Windows users to operate device<br>
+
+[Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal&hl=en_US&gl=US) - For Android users; download the [configuration](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) file for easy setup.
 
 [PCB KiCAD file](https://github.com/jgazeley/n64cartreader/blob/main/main_pcb.kicad_pcb) - From the sanni Cart Reader wiki, [here](https://github.com/sanni/cartreader/wiki/How-to-order-a-PCB) are the details on ordering a custom PCB board. Alternatively, I have boards printed and ready to go that I can provide for anyone interested. PM for details.
 <br><br>
 ***
 
 **Replace code and upload to Arduino**:<br>
-Flash the Arduino (MEGA PRO 2560) using the Arduino IDE. [This page](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino) on the sanni Cart Reader wiki has the details for downloading the Arduino IDE program and setting up the drivers for the MEGA PRO 2560 if necessary. Before uploading the code, copy the following files and replace the originals:
+Flash the Arduino (MEGA PRO 2560) using the Arduino IDE. [This page](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino) on the sanni Cart Reader wiki has the details for downloading the Arduino IDE program and setting up the drivers for the MEGA PRO 2560 if necessary. Before uploading the code, copy the following files to the `...\Arduino IDE Portable\portable\sketchbook` directory and replace the originals:
 
-_Replace the files in the ...\Arduino IDE Portable\portable\sketchbook directory._<br>
+
 [Cart_Reader.ino](https://github.com/jgazeley/n64cartreader/blob/main/code/Cart_Reader.ino)<br>
 [N64.ino](https://github.com/jgazeley/n64cartreader/blob/main/code/N64.ino)<br>
-[options.h](https://github.com/jgazeley/n64cartreader/blob/main/code/options.h)
+[options.h](https://github.com/jgazeley/n64cartreader/blob/main/code/options.h)<br>
+_Replace these files in the ...\Arduino IDE Portable\portable\sketchbook directory._
 <br><br>
 ***
 
