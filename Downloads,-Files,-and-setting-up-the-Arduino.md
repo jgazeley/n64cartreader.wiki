@@ -1,0 +1,3 @@
+[Flashing the Arduino (MEGA PRO 2560)](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino) - Portable install download with necessary sanni Cart Reader code included
+
+[PCB KiCAD file](https://github.com/jgazeley/n64cartreader/blob/main/main_pcb.kicad_pcb) - From the sanni Cart Reader wiki, [here](https://github.com/sanni/cartreader/wiki/How-to-order-a-PCB) are the details on ordering a custom PCB board. Alternatively, I have boards printed and ready to go that I can provide for anyone interested. PM for details.
