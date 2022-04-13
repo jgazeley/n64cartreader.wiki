@@ -34,7 +34,7 @@ _This is for reference if doing a custom build. My PCB takes care of all of thes
 ![](https://preview.redd.it/uxqutl21m5t81.jpg?width=6040&format=pjpg&auto=webp&s=a600b251aae2293782acbf4ed28628226f9d8eaf)
 _Controller port soldered to the board; glued and zip tied for stability_<br><br>
 
-**Step 4**:<br> (Optional but highly recommended) Refer to the wiring schematic above and use a multimeter to double check all of the connections. For instance AD13 on the N64 (cartridge pin #5) should be connected to A13 on the Arduino, and EEPROM_CLK (cartridge pin #19) should be connected to CLK1 on the clock generator module. Use the continuity feature on the multimeter to check all these connections which will beep and/or display something when there is continuity. This is not a tutorial on using a multimeter, but there are plenty of great YouTube videos and other resources to learn the basics.<br><br>
+**Step 4**:<br> (Optional but highly recommended) Refer to the wiring schematic above and use a multimeter to double check all of the connections. For instance AD13 on the N64 (cartridge pin #5) should be connected to A13 on the Arduino, and EEPROM_CLK (cartridge pin #19) should be connected to CLK1 on the clock generator module. Use the continuity feature on the multimeter to check all these connections which will beep and/or display something when there is continuity. _This is not a tutorial on using a multimeter, but there are plenty of great YouTube videos and other resources to learn the basics._<br><br>
 
 **Spot Check:** This is what everything looks like attached to the board.
 
