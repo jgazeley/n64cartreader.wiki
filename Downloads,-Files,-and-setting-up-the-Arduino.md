@@ -15,4 +15,4 @@ Connect to the device to ensure everything is working. The device is completely 
 You can use the Arduino IDE serial monitor to control the device and test that it is working correctly. In the Arduino IDE go to Tools/Serial Monitor. In the bottom right, make sure "No line ending" and "9600 baud" are selected from the drop down menus.
 
 ![](https://preview.redd.it/qck8owzgu5t81.jpg?width=1139&format=pjpg&auto=webp&s=9d4825ccb6c36a43417481a3134202c0d016a78d)
-Make sure 'No line ending' and 9600 baud are selected.
+_Make sure 'No line ending' and 9600 baud are selected._
