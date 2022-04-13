@@ -1,0 +1,33 @@
+The device can be controlled multiple ways:<br>
+
+**For Windows systems**:<br> I recommend downloading [PuTTY](https://www.putty.org/) to control the device. In Windows, go to "Device Manager", select "Ports" and the device should show up as COM# (# will vary). In PuTTY, select Connection Type: "Serial" and enter COM# (# being the # you see in Device Manager, see images for an example). Make sure Speed is set to "9600". You can save your configuration by entering a name and using the Save button. Then you can load the configuration using Load. See image for example.
+![putty](https://user-images.githubusercontent.com/89006649/163255730-a5c36813-b4a7-441c-adde-c2492dd997ba.jpg)
+
+***
+<br>
+**Linux/Mac users**:<br> I recommend using screen. Determine the USB device name (example: /dev/ttyUSB0 or /dev/ACM0) and then enter sudo screen /dev/tty<device name> where <device name> is USB0, ACM0, or whatever the device is called on your system. One way to determine the device name is to enter the following command sequence:
+
+Make sure the N64 cart reader is not connected, and then enter the following:<br>
+`ls /dev/tty* > temp1`<br>
+
+Now you can connect the N64 cart reader to the USB port, and then enter the following:<br>
+`ls /dev/tty* > temp2`<br>
+
+The device name can then be determined by typing:<br>
+`diff temp1 temp2`<br>
+
+This should display the device name. In my case it is **/dev/ttyACM0**.
+
+You can then remove the temp files:<br>
+`rm temp1 temp2`
+
+Use the device name to connect to the device with screen:<br>
+`sudo screen /dev/ttyACM0`
+
+![linuxscreen](https://user-images.githubusercontent.com/89006649/163265971-f920e5ec-869a-4713-bbe3-6912077eefaa.png)
+![linuxscreen2](https://user-images.githubusercontent.com/89006649/163267268-a647b314-ba43-4a40-8c08-f821a90bd8b0.png)
+
+***
+<br>
+*Android users:<br> Download the app "Serial USB Terminal" and import [this](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) configuration file for easy setup. A USB OTG adapter is also required.
+![Screenshot_20220317-013020](https://user-images.githubusercontent.com/89006649/163248865-da5706ab-1241-4c55-8b6c-3c2b1868ea7b.png)
