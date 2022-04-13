@@ -6,7 +6,7 @@ The device can be controlled multiple ways:<br>
 ***
 <br>
 
-**Linux/Mac users**:<br> I recommend using screen. Determine the USB device name (example: /dev/ttyUSB0 or /dev/ACM0) and then enter `sudo screen /dev/tty<device name>` where `<device name>` is USB0, ACM0, or whatever the device is called on your system. 
+**Linux/Mac users**:<br> I recommend using `screen`. Determine the USB device name (example: /dev/ttyUSB0 or /dev/ACM0) and then enter `sudo screen /dev/tty<device name>` where `<device name>` is USB0, ACM0, or whatever the device is called on your system. 
 
 To determine device name:
 
@@ -24,7 +24,7 @@ This should display the device name. In my case it is **/dev/ttyACM0**.
 You can then remove the temp files:<br>
 `rm temp1 temp2`
 
-Use the device name to connect to the device with screen:<br>
+Use the device name to connect to the device with `screen`:<br>
 `sudo screen /dev/ttyACM0`
 
 ![linuxscreen](https://user-images.githubusercontent.com/89006649/163265971-f920e5ec-869a-4713-bbe3-6912077eefaa.png)
