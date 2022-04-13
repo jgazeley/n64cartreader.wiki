@@ -5,7 +5,7 @@
 Flash the Arduino (MEGA PRO 2560) using the Arduino IDE. [This page](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino) on the sanni Cart Reader wiki has the details for downloading the Arduino IDE program and setting up the drivers for the MEGA PRO 2560 if necessary. Before uploading the code, copy the following files and replace the originals:
 
 [Cart_Reader.ino](https://github.com/jgazeley/n64cartreader/blob/main/code/Cart_Reader.ino)<br>
-[N64.ino](https://github.com/jgazeley/n64cartreader/blob/main/code/N64.ino)
+[N64.ino](https://github.com/jgazeley/n64cartreader/blob/main/code/N64.ino)<br>
 [options.h](https://github.com/jgazeley/n64cartreader/blob/main/code/options.h)
 
 Prepare your SD card by formatting it to FAT32 and copying the n64.txt file to the root directory of the SD card.
