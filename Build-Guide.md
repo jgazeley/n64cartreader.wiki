@@ -14,13 +14,18 @@ _With my PCB, the cartridge slot should be inserted as pictured._<br><br>
 
 **Controller wiring:**
 
-Red -> 3.3 volts
-White -> D7 on MEGA 2560 PRO
-Black -> Ground
-The 1K resistor goes between 3.3V and the D7 data line (pin 21 on N64 cartridge)
+Red -> 3.3 volts<br>
+White -> D7 on MEGA 2560 PRO<br>
+Black -> Ground<br>
+The 1K resistor goes between 3.3V and the D7 data line (pin 21 on N64 cartridge)<br>
 
 ![](https://preview.redd.it/er70nb3fh5t81.png?width=1761&format=png&auto=webp&s=4e94741113ee7965d6a86781b564b26328ba7f6b)
 _Red - 3.3 V; White - D7 (Arduino data); Black - GND_<br><br>
+
+**Step 3**:<br> (Optional) Add hot glue to the solder joints of the controller cable, and to the controller port to secure it to the PCB. As long as the three connections are made to 3V3, D7 and GND, the port should function. Some people might prefer to cut the cable longer and let it hang away from the board. Do what you think looks best and whatever keeps the cable and connections secure. If you use my circuit board there are some holes to zip tie the port to for additional support. Make sure the zip tie "fastener" end is opposite the cartridge slot or it will block the cartridge from inserting.
+
+![](https://preview.redd.it/uxqutl21m5t81.jpg?width=6040&format=pjpg&auto=webp&s=a600b251aae2293782acbf4ed28628226f9d8eaf)
+_Controller port soldered to the board; glued and zip tied for stability_<br><br>
 
 **Full Wiring Schematic:**
 
@@ -28,11 +33,6 @@ Shouldn't be necessary with one of my custom PCBs but here is the schematic for 
 
 ![](https://preview.redd.it/mzwpu3ugi5t81.png?width=1580&format=png&auto=webp&s=ca24d4ed7d4ba1901b0f6e29f71bac215804d437)
 _This is for reference if doing a custom build. My PCB takes care of all of these connections._<br><br>
-
-**Step 3**:<br> (Optional) Add hot glue to the solder joints of the controller cable, and to the controller port to secure it to the PCB. As long as the three connections are made to 3V3, D7 and GND, the port should function. Some people might prefer to cut the cable longer and let it hang away from the board. Do what you think looks best and whatever keeps the cable and connections secure. If you use my circuit board there are some holes to zip tie the port to for additional support. Make sure the zip tie "fastener" end is opposite the cartridge slot or it will block the cartridge from inserting.
-
-![](https://preview.redd.it/uxqutl21m5t81.jpg?width=6040&format=pjpg&auto=webp&s=a600b251aae2293782acbf4ed28628226f9d8eaf)
-_Controller port soldered to the board; glued and zip tied for stability_<br><br>
 
 **Step 4**:<br> (Optional but highly recommended) Refer to the wiring schematic above and use a multimeter to double check all of the connections. For instance AD13 on the N64 (cartridge pin #5) should be connected to A13 on the Arduino, and EEPROM_CLK (cartridge pin #19) should be connected to CLK1 on the clock generator module. Use the continuity feature on the multimeter to check all these connections which will beep and/or display something when there is continuity. _This is not a tutorial on using a multimeter, but there are plenty of great YouTube videos and other resources to learn the basics._<br><br>
 
