@@ -1,5 +1,5 @@
 Printed circuit board<br>
-[MEGA PRO 2560](https://www.amazon.com/dp/B07TGF9VMQ/?coliid=I2EKJHKCM3EWXH&colid=2D9YZCU5L0Q8Z&psc=1&ref_=lv_ov_lig_dp_it)<br>
+[MEGA 2560 PRO](https://www.amazon.com/dp/B07TGF9VMQ/?coliid=I2EKJHKCM3EWXH&colid=2D9YZCU5L0Q8Z&psc=1&ref_=lv_ov_lig_dp_it)<br>
 [SD Card Module](https://www.amazon.com/dp/B08CMLG4D6/?coliid=I3SOXN6UT9UUSA&colid=2D9YZCU5L0Q8Z&psc=1&ref_=lv_ov_lig_dp_it)<br>
 [Clock Generator](https://www.amazon.com/dp/B00SK8LNYG/?coliid=I2V2BTKHZ6KJ7U&colid=2D9YZCU5L0Q8Z&psc=1&ref_=lv_ov_lig_dp_it)<br>
 [N64 Controller Extension](https://www.amazon.com/dp/B08TLXZ5B6/?coliid=I2G7QOP29RWDR&colid=2D9YZCU5L0Q8Z&psc=1&ref_=lv_ov_lig_dp_it)<br>
