@@ -1,13 +1,13 @@
-**Step 1**:<br> Solder the pin headers for the MEGA PRO 2560, SD card module, and Clock generator. _This is not a soldering tutorial but there are plenty of great resources on YouTube and elsewhere online for soldering tips._
+**Step 1**:<br> Solder the pin headers for the MEGA 2560 PRO, SD card module, and Clock generator. _This is not a soldering tutorial but there are plenty of great resources on YouTube and elsewhere online for soldering tips._
 
 I typically place the pin headers facing down for all of these parts. See the parts list for the "top" of each module.
 
-The MEGA PRO 2560 has a spare 2x3 pin header that should not be soldered to the board. Only solder the 2x16, 2x21, and the 2x6 header for pins D48-D53. See red boxes below for the required pins.
+The MEGA 2560 PRO has a spare 2x3 pin header that should not be soldered to the board. Only solder the 2x16, 2x21, and the 2x6 header for pins D48-D53. See red boxes below for the required pins.
 
 ![](https://preview.redd.it/w5mz2jj8e5t81.png?width=505&format=png&auto=webp&s=e2e1ee9610861873a7c9a2bdc7639d27dfccd181)<br>
 _Solder only the pin headers in the red boxes. Do not solder the ICSP pins._<br><br>
 
-**Step 2**:<br> Solder the MEGA PRO 2560, SD card module, Clock generator, N64 Cartridge Slot, and 1K resistor to the circuit board. Then, cut the N64 controller extension cable to size, and solder the red, white, and black wires within the cable sleeve to the circuit board. Make sure to cut the correct side of the controller cable. Test it with your controller to make sure it is the correct plug.
+**Step 2**:<br> Solder the MEGA 2560 PRO, SD card module, Clock generator, N64 Cartridge Slot, and 1K resistor to the circuit board. Then, cut the N64 controller extension cable to size, and solder the red, white, and black wires within the cable sleeve to the circuit board. Make sure to cut the correct side of the controller cable. Test it with your controller to make sure it is the correct plug.
 
 ![](https://preview.redd.it/1pcxrmyos5t81.jpg?width=4032&format=pjpg&auto=webp&s=1a5734eec4357344d3cb2a9d16499cf1fae0a6aa)
 _With my PCB, the cartridge slot should be inserted as pictured._<br><br>
