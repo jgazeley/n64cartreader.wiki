@@ -10,5 +10,3 @@ Zip tie (x1)<br>
 
 ![](https://preview.redd.it/ciylewubf5t81.jpg?width=4032&format=pjpg&auto=webp&s=f52b22560592b94f0f0c511febdc4765fc3d2d59)
 _Parts required for assembly_
-
-I provided links to all of the parts so you can source them yourself. I also have full build kits available with all of the parts required if anyone is interested. PM for more info.
