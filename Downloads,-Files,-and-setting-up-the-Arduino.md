@@ -13,7 +13,7 @@
 ***
 
 **Replace code and upload to Arduino**:<br>
-Flash the Arduino (MEGA PRO 2560) using the Arduino IDE. [This page](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino) on the sanni Cart Reader wiki has the details for downloading the Arduino IDE program and setting up the drivers for the MEGA PRO 2560 if necessary. Before uploading the code, copy the following files to the `...\Arduino IDE Portable\portable\sketchbook` directory and replace the originals:
+Flash the Arduino (MEGA 2560 PRO) using the Arduino IDE. [This page](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino) on the sanni Cart Reader wiki has the details for downloading the Arduino IDE program and setting up the drivers for the MEGA 2560 PRO if necessary. Before uploading the code, copy the following files to the `...\Arduino IDE Portable\portable\sketchbook` directory and replace the originals:
 
 
 [Cart_Reader.ino](https://github.com/jgazeley/n64cartreader/blob/main/code/Cart_Reader.ino)<br>
