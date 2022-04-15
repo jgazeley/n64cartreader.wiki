@@ -1,4 +1,4 @@
-This is a guide on how to make your own N64 Rom/Save dumper. I provided links to the necessary parts so you can source your own if desired. Here is an example of the working device:
+This is a wiki for my N64 Rom/Save dumper, a modification of the [sanni Cart Reader](https://github.com/sanni/cartreader). Includes usage information, a build guide for DIY, known issues, and more.
 
 ![PXL_20220412_010828223](https://user-images.githubusercontent.com/89006649/163268761-097de89f-094f-433e-be39-447687ecb9c6.jpg)
 
