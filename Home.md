@@ -1,4 +1,4 @@
-This is a wiki for my N64 Rom/Save dumper, a modification of the [sanni Cart Reader](https://github.com/sanni/cartreader). Includes usage information, a build guide for DIY, known issues, and more.
+This is a wiki for my N64 Rom/Save dumper, a modification of the [sanni Cart Reader](https://github.com/sanni/cartreader). Includes information on using the device, a build guide for DIY, known issues, and more.
 
 ![PXL_20220412_010828223](https://user-images.githubusercontent.com/89006649/163268761-097de89f-094f-433e-be39-447687ecb9c6.jpg)
 
