@@ -1,3 +1,5 @@
+See the [Parts List](https://github.com/jgazeley/n64cartreader/wiki/Parts-List) and [Tools Required](https://github.com/jgazeley/n64cartreader/wiki/Tools-Required) before getting started.
+
 **Step 1**:<br> Solder the pin headers for the MEGA 2560 PRO, SD card module, and Clock generator. _This is not a soldering tutorial but there are plenty of great resources on YouTube and elsewhere online for soldering tips._
 
 I typically place the pin headers facing down for all of these parts. See the parts list for the "top" of each module.
