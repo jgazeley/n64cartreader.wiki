@@ -8,7 +8,7 @@
 
 [Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal&hl=en_US&gl=US) - For Android users; download the [configuration](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) file for easy setup.
 
-[PCB KiCAD file](https://github.com/jgazeley/n64cartreader/tree/main/pcb/main_pcb.kicad_pcb) - From the sanni Cart Reader wiki, [here](https://github.com/sanni/cartreader/wiki/How-to-order-a-PCB) are the details on ordering a custom PCB board.
+[PCB KiCAD file](https://github.com/jgazeley/n64cartreader/tree/main/pcb/main_pcb.kicad_pcb) - [Here](https://github.com/sanni/cartreader/wiki/How-to-order-a-PCB) are the details on ordering a custom PCB board.
 <br><br>
 ***
 
