@@ -1,5 +1,5 @@
 **Set up the microSD card**:<br>
-Before using, be sure you have a FAT32/exFAT formatted microSD card with the [n64.txt](https://github.com/sanni/cartreader/blob/master/sd/n64.txt) file in the root directory. The microSD card should be 4 GB or larger.<br> 
+Before using, be sure you have a FAT32/exFAT formatted microSD card with the [n64.txt](https://raw.githubusercontent.com/sanni/cartreader/master/sd/n64.txt) file in the root directory. The microSD card should be 4 GB or larger.<br> 
 
 <br>
 
