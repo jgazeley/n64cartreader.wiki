@@ -6,7 +6,8 @@ Before using, be sure you have a FAT32/exFAT formatted microSD card that is 4 GB
 
 The device can be controlled multiple ways:<br>
 
-**Windows users**:<br> I recommend downloading [PuTTY](https://www.putty.org/) to control the device. In Windows, go to `Device Manager`, select `Ports` and the device should show up as COM# (# will vary). In PuTTY, select `Connection Type: Serial` and enter COM# (# being the # you see in Device Manager, see images for an example). Make sure `Speed is set to 9600`. You can save your configuration by entering a name and using the `Save` button. Then you can load the configuration using `Load`. See image for example of my saved `N64 Cart Reader` configuration.
+**Windows users**:<br> I recommend downloading [PuTTY](https://www.putty.org/) to control the device. In Windows, go to `Device Manager`, select `Ports` and the device should show up as COM# (# will vary). In PuTTY, select `Connection Type: Serial` and enter COM# (# being the # you see in Device Manager, see images for an example). Make sure `Speed is set to 9600`. You can save your configuration by entering a name and using the `Save` button. Then you can load the configuration using `Load`.<br><br>
+See image for example of my saved `N64 Cart Reader` configuration.
 ![putty](https://user-images.githubusercontent.com/89006649/163255730-a5c36813-b4a7-441c-adde-c2492dd997ba.jpg)
 ![Annotation 2022-04-14 183507](https://user-images.githubusercontent.com/89006649/163604658-b2aab430-033e-42ee-a7ea-eb7b9bac352f.png)
 
