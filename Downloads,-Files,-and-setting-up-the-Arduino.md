@@ -2,7 +2,7 @@
 
 [Flashing the Arduino (MEGA 2560 PRO)](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino) - Portable install download with Arduino IDE and necessary sanni Cart Reader code included
 
-[n64.txt](https://raw.githubusercontent.com/sanni/cartreader/master/sd/n64.txt) - Copy to root of micro SD card<br>
+[n64.txt](https://raw.githubusercontent.com/sanni/cartreader/master/sd/n64.txt) - Right-click and `Save as` this page as `n64.txt` and place in the root directory of the microSD card<br>
 
 [PuTTY](https://www.putty.org/) - Recommended for Windows users to operate device<br>
 
