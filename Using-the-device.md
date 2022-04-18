@@ -1,3 +1,8 @@
+**Set up the microSD card**:<br>
+Before using, be sure you have a FAT32/exFAT formatted microSD card with the [n64.txt](https://github.com/sanni/cartreader/blob/master/sd/n64.txt) file in the root directory. The microSD card should be 4 GB or larger.<br> 
+
+<br>
+
 The device can be controlled multiple ways:<br>
 
 **Windows users**:<br> I recommend downloading [PuTTY](https://www.putty.org/) to control the device. In Windows, go to `Device Manager`, select `Ports` and the device should show up as COM# (# will vary). In PuTTY, select `Connection Type: Serial` and enter COM# (# being the # you see in Device Manager, see images for an example). Make sure `Speed is set to 9600`. You can save your configuration by entering a name and using the Save button. Then you can load the configuration using Load. See image for example.
