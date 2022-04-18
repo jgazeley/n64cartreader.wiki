@@ -4,9 +4,9 @@
 
 [n64.txt](https://raw.githubusercontent.com/sanni/cartreader/master/sd/n64.txt) - Right-click and `Save as` this page as `n64.txt` and place in the root directory of the microSD card<br>
 
-[PuTTY](https://www.putty.org/) - Recommended for Windows users to operate device<br>
+[PuTTY](https://www.putty.org/) - Recommended application for Windows users to operate the device. Make use of the `Save` and `Load` option to save your N64 Cart Reader configuration in PuTTY. See [Using the Device](https://github.com/jgazeley/n64cartreader/wiki/Using-the-device) for more info.<br>
 
-[Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal&hl=en_US&gl=US) - For Android users; download the [configuration](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) file for easy setup.
+[Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal&hl=en_US&gl=US) _(Android only)_ -  Download the [configuration](https://github.com/jgazeley/n64cartreader/blob/main/n64cartreader.txt) file for easy setup.
 
 [main_pcb.kicad_pcb](https://github.com/jgazeley/n64cartreader/tree/main/pcb/main_pcb.kicad_pcb) - PCB file for KiCAD, [here](https://github.com/sanni/cartreader/wiki/How-to-order-a-PCB) are the details on ordering a custom PCB board.
 <br><br>
