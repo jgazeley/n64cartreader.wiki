@@ -43,5 +43,5 @@ Use the device name to connect to the device with `screen`:<br>
 <br>
 
 **Android users**:<br> Download the app [Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal&hl=en_US&gl=US) and import [this](https://raw.githubusercontent.com/jgazeley/n64cartreader/main/n64cartreader.txt) configuration file for easy setup. A [USB OTG adapter](https://www.google.com/search?q=usb+otg+adapter&rlz=1C1ONGR_enUS996US996&oq=USB+OTG+adapter&aqs=chrome.0.35i39j0i512l9.1758j0j7&sourceid=chrome&ie=UTF-8) is also required.<br><br>
-![android](https://user-images.githubusercontent.com/89006649/163268388-61a010c8-ae6e-454b-9bd1-7234e96d6664.png)
 
+![android](https://user-images.githubusercontent.com/89006649/171938872-d692c80f-fe8c-4ee9-9113-56fd095a9bde.png)
